@@ -1,0 +1,708 @@
+{
+  "title": "Hair Genome — Complete System Workflow",
+  "subtitle": "AI-Powered Hair Science Diagnostics & Authenticity Intelligence Platform",
+  "layout": "top-to-bottom with 4 horizontal swim lanes",
+  "style": {
+    "theme": "dark premium scientific",
+    "background": "#0A0E1A",
+    "accent_colors": [
+      "#C9A84C",
+      "#FFFFFF",
+      "#3B82F6",
+      "#10B981",
+      "#F59E0B",
+      "#EF4444"
+    ],
+    "font": "Inter or SF Pro Display",
+    "connector_style": "curved arrows with glow"
+  },
+  "flows": [
+    {
+      "id": "flow_a",
+      "name": "FLOW A — BUNDLE GENOME",
+      "label": "Product Side",
+      "color": "#C9A84C",
+      "icon": "dna-strand",
+      "position": "top-left",
+      "description": "Every H&C bundle gets a scientifically generated identity",
+      "steps": [
+        {
+          "id": "a1",
+          "type": "start_node",
+          "label": "Raw Hair Arrives at H&C",
+          "sublabel": "100% Ethical Indian Temple Donations",
+          "icon": "temple",
+          "color": "#C9A84C",
+          "connects_to": "a2"
+        },
+        {
+          "id": "a2",
+          "type": "process_node",
+          "label": "Extension Bundles Produced",
+          "sublabel": "Currently under develoopment: QR attached production",
+          "icon": "shipping-box",
+          "color": "#C9A84C",
+          "connects_to": "a3"
+        },
+        {
+          "id": "a3",
+          "type": "expanded_process_block",
+          "label": "LAB ANALYSIS",
+          "sublabel": "Existing Equipment — Running Since 1996",
+          "icon": "microscope",
+          "color": "#C9A84C",
+          "border": "gold dashed",
+          "sub_steps": [
+            {
+              "id": "a3_1",
+              "label": "1. Microscope Imaging",
+              "icon": "microscope",
+              "details": [
+                "AI scans cuticle alignment",
+                "Calculates: Cuticle Integrity %",
+                "Detects: silicone coating (absent)",
+                "Confirms: strand direction uniformity"
+              ],
+              "output_metric": "Cuticle Integrity %"
+            },
+            {
+              "id": "a3_2",
+              "label": "2. Moisture Content Analysis",
+              "icon": "droplet",
+              "details": [
+                "Measures: % moisture retention",
+                "Rates: Moisture Index (1–10 scale)"
+              ],
+              "output_metric": "Moisture Index (1–10)"
+            },
+            {
+              "id": "a3_3",
+              "label": "3. Elasticity Testing",
+              "icon": "stretch-arrows",
+              "details": [
+                "Measures: stretch-before-break ratio",
+                "Rates: Elasticity Index (1–10 scale)"
+              ],
+              "output_metric": "Elasticity Index (1–10)"
+            },
+            {
+              "id": "a3_4",
+              "label": "4. Surface Strength Test",
+              "icon": "shield-check",
+              "details": [
+                "Measures: cuticle resistance",
+                "Rates: Durability Index (1–10 scale)"
+              ],
+              "output_metric": "Durability Index (1–10)"
+            }
+          ],
+          "connects_to": "a4"
+        },
+        {
+          "id": "a4",
+          "type": "ai_process_node",
+          "label": "AI Processes All Data Points",
+          "icon": "brain-circuit",
+          "color": "#3B82F6",
+          "outputs": [
+            "Generates: HAIR INTEGRITY SCORE (0–100)",
+            "Creates: Digital Bundle Certificate",
+            "Assigns: Unique Bundle ID"
+          ],
+          "connects_to": "a5"
+        },
+        {
+          "id": "a5",
+          "type": "action_node",
+          "label": "Bundle Ships with QR Code",
+          "sublabel": "Physical QR sticker on every bundle",
+          "icon": "qr-code",
+          "color": "#C9A84C",
+          "connects_to": "a6"
+        },
+        {
+          "id": "a6",
+          "type": "action_node",
+          "label": "Stylist Scans QR Code",
+          "sublabel": "Opens on H&C website instantly",
+          "icon": "smartphone-scan",
+          "color": "#FFFFFF",
+          "connects_to": "a7"
+        },
+        {
+          "id": "a7",
+          "type": "output_card",
+          "label": "HAIR GENOME CERTIFICATE",
+          "icon": "certificate-badge",
+          "color": "#C9A84C",
+          "border": "gold solid glow",
+          "content": {
+            "bundle_id": "HG-2026-04-2847",
+            "headline_score": {
+              "label": "Hair Integrity Score",
+              "value": "94/100",
+              "icon": "star"
+            },
+            "metrics": [
+              {
+                "label": "Cuticle Integrity",
+                "value": "97%",
+                "bar_fill": 0.97
+              },
+              {
+                "label": "Moisture Index",
+                "value": "8.4/10",
+                "bar_fill": 0.84
+              },
+              {
+                "label": "Elasticity Index",
+                "value": "8.8/10",
+                "bar_fill": 0.88
+              },
+              {
+                "label": "Durability Index",
+                "value": "9.1/10",
+                "bar_fill": 0.91
+              }
+            ],
+            "provenance": [
+              {
+                "label": "Texture",
+                "value": "Natural Wave (2A–2B)"
+              },
+              {
+                "label": "Color",
+                "value": "Level 7 Natural"
+              },
+              {
+                "label": "Process",
+                "value": "Textile Dye"
+              },
+              {
+                "label": "Source",
+                "value": "Southern Indian Temple"
+              },
+              {
+                "label": "Production",
+                "value": "March 2026"
+              },
+              {
+                "label": "QC Pass",
+                "value": "Los Angeles, CA"
+              }
+            ],
+            "verification_checks": [
+              {
+                "label": "Cuticle-intact verified",
+                "status": "pass",
+                "icon": "checkmark-green"
+              },
+              {
+                "label": "No silicone coating detected",
+                "status": "pass",
+                "icon": "checkmark-green"
+              },
+              {
+                "label": "Strand direction: 99.2% uniform",
+                "status": "pass",
+                "icon": "checkmark-green"
+              },
+              {
+                "label": "Zero synthetic fiber detected",
+                "status": "pass",
+                "icon": "checkmark-green"
+              }
+            ],
+            "actions": [
+              "Compare to Industry Average",
+              "View Full Lab Report",
+              "Match to Client →"
+            ]
+          },
+          "connects_to": [
+            "flow_c"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flow_b",
+      "name": "FLOW B — CLIENT GENOME",
+      "label": "Client Side",
+      "color": "#10B981",
+      "icon": "user-scan",
+      "position": "top-right",
+      "description": "Stylist submits client's hair for AI analysis",
+      "steps": [
+        {
+          "id": "b1",
+          "type": "start_node",
+          "label": "Stylist Initiates Client Analysis",
+          "sublabel": "Via Hair Genome Portal on H&C Website",
+          "icon": "user-plus",
+          "color": "#10B981",
+          "connects_to": [
+            "b2_option1",
+            "b2_option2"
+          ]
+        },
+        {
+          "id": "b2_option1",
+          "type": "decision_branch",
+          "branch_label": "OPTION 1",
+          "label": "Photo Submission (MVP — Immediate)",
+          "icon": "camera",
+          "color": "#10B981",
+          "details": [
+            "3 high-res photos required:",
+            "→ Crown view",
+            "→ Nape view",
+            "→ Strand close-up",
+            "",
+            "AI Vision analyzes:",
+            "→ Curl pattern",
+            "→ Apparent porosity",
+            "→ Visible cuticle condition",
+            "→ Estimated density"
+          ],
+          "connects_to": "b3"
+        },
+        {
+          "id": "b2_option2",
+          "type": "decision_branch",
+          "branch_label": "OPTION 2",
+          "label": "Strand Submission (Phase 2 — Premium)",
+          "icon": "mail-package",
+          "color": "#10B981",
+          "details": [
+            "Stylist mails 10–15 strands to H&C lab",
+            "",
+            "Lab runs full analysis:",
+            "→ Microscope imaging",
+            "→ Moisture content",
+            "→ Elasticity testing",
+            "→ Surface strength",
+            "",
+            "AI generates precision Client Genome"
+          ],
+          "connects_to": "b3"
+        },
+        {
+          "id": "b3",
+          "type": "ai_process_node",
+          "label": "AI Generates Client Hair Health Report",
+          "icon": "brain-circuit",
+          "color": "#3B82F6",
+          "connects_to": "b4"
+        },
+        {
+          "id": "b4",
+          "type": "output_card",
+          "label": "CLIENT HAIR HEALTH REPORT",
+          "icon": "clipboard-health",
+          "color": "#10B981",
+          "border": "green solid glow",
+          "content": {
+            "sections": [
+              {
+                "section_title": "HAIR HEALTH OVERVIEW",
+                "data": [
+                  {
+                    "label": "Curl Classification",
+                    "value": "2B–2C"
+                  },
+                  {
+                    "label": "Estimated Porosity",
+                    "value": "Medium-High"
+                  },
+                  {
+                    "label": "Cuticle Condition",
+                    "value": "Good (minor lifting)"
+                  },
+                  {
+                    "label": "Elasticity Estimate",
+                    "value": "7.5/10"
+                  },
+                  {
+                    "label": "Density",
+                    "value": "Medium"
+                  },
+                  {
+                    "label": "Current Length",
+                    "value": "~14 inches"
+                  }
+                ]
+              },
+              {
+                "section_title": "EXTENSION COMPATIBILITY",
+                "data": [
+                  {
+                    "label": "Best Method",
+                    "value": "Hand-Tied Weft",
+                    "note": "lowest stress for medium-high porosity hair",
+                    "icon": "thumbs-up-green"
+                  },
+                  {
+                    "label": "Alt Method",
+                    "value": "Cylinder I-Tips",
+                    "note": "also safe",
+                    "icon": "check-blue"
+                  },
+                  {
+                    "label": "Caution",
+                    "value": "Poly Bonds",
+                    "note": "heat fusion may lift already-raised cuticles further",
+                    "icon": "warning-yellow"
+                  }
+                ]
+              },
+              {
+                "section_title": "RECOMMENDED MATCH",
+                "data": [
+                  {
+                    "label": "Texture",
+                    "value": "Extra Body Wave",
+                    "note": "best 2B–2C blend based on curl analysis"
+                  },
+                  {
+                    "label": "Color",
+                    "value": "Level 6 Natural",
+                    "note": "closest to detected undertone"
+                  },
+                  {
+                    "label": "Density",
+                    "value": "Thin or Full",
+                    "note": "based on client's natural density"
+                  },
+                  {
+                    "label": "Finish",
+                    "value": "Layered",
+                    "note": "lighter weight for medium-high porosity"
+                  }
+                ]
+              },
+              {
+                "section_title": "PREDICTED EXTENSION LIFESPAN",
+                "data": [
+                  {
+                    "label": "Hand-Tied Weft",
+                    "value": "2.5–3.5 years"
+                  },
+                  {
+                    "label": "Based on",
+                    "value": "porosity level, estimated maintenance frequency, climate factors"
+                  }
+                ]
+              },
+              {
+                "section_title": "PERSONALIZED CARE PROTOCOL",
+                "items": [
+                  "Wash frequency: Max 2x/week (porosity)",
+                  "Detangle: Wet only, wide-tooth comb",
+                  "Products: Moisture-rich, avoid protein overload",
+                  "Sleep: Loose braid, silk pillowcase",
+                  "Climate alert: High-humidity area → anti-frizz protocol recommended"
+                ]
+              }
+            ],
+            "actions": [
+              "Match to Available Bundles →",
+              "Save Client Profile",
+              "Schedule Follow-Up Analysis"
+            ]
+          },
+          "connects_to": [
+            "flow_c",
+            "flow_d"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "flow_c",
+      "name": "FLOW C — COMPATIBILITY MATCH",
+      "label": "Bundle Meets Client",
+      "color": "#3B82F6",
+      "icon": "link-chain",
+      "position": "center",
+      "description": "AI calculates biological compatibility between Bundle Genome and Client Genome",
+      "steps": [
+        {
+          "id": "c1",
+          "type": "merge_node",
+          "inputs": [
+            {
+              "from": "flow_a (a7)",
+              "label": "BUNDLE GENOME",
+              "sublabel": "H&C Extension Bundle",
+              "color": "#C9A84C"
+            },
+            {
+              "from": "flow_b (b4)",
+              "label": "CLIENT GENOME",
+              "sublabel": "Client's Natural Hair",
+              "color": "#10B981"
+            }
+          ],
+          "icon": "merge-arrows",
+          "connects_to": "c2"
+        },
+        {
+          "id": "c2",
+          "type": "ai_process_node",
+          "label": "AI COMPATIBILITY ENGINE",
+          "icon": "brain-circuit",
+          "color": "#3B82F6",
+          "factors_compared": [
+            {
+              "factor": "Curl pattern alignment",
+              "icon": "wave"
+            },
+            {
+              "factor": "Porosity compatibility",
+              "icon": "sponge"
+            },
+            {
+              "factor": "Elasticity harmony",
+              "note": "similar flex = natural movement",
+              "icon": "spring"
+            },
+            {
+              "factor": "Cuticle direction match",
+              "icon": "arrow-alignment"
+            },
+            {
+              "factor": "Weight-to-density ratio",
+              "note": "will bundle stress client's hair?",
+              "icon": "weight-scale"
+            },
+            {
+              "factor": "Color depth match",
+              "note": "beyond visual — structural color properties",
+              "icon": "palette"
+            },
+            {
+              "factor": "Environmental behavior prediction",
+              "note": "humidity response similarity",
+              "icon": "cloud-sun"
+            }
+          ],
+          "connects_to": "c3"
+        },
+        {
+          "id": "c3",
+          "type": "output_card",
+          "label": "COMPATIBILITY REPORT",
+          "icon": "match-report",
+          "color": "#3B82F6",
+          "border": "blue solid glow",
+          "content": {
+            "headline_score": {
+              "label": "Biological Compatibility",
+              "value": "94%",
+              "icon": "star"
+            },
+            "breakdown_bars": [
+              {
+                "label": "Curl Match",
+                "value": "96%",
+                "bar_fill": 0.96,
+                "color": "#10B981"
+              },
+              {
+                "label": "Porosity Harmony",
+                "value": "91%",
+                "bar_fill": 0.91,
+                "color": "#3B82F6"
+              },
+              {
+                "label": "Elasticity Sync",
+                "value": "95%",
+                "bar_fill": 0.95,
+                "color": "#C9A84C"
+              },
+              {
+                "label": "Color Depth",
+                "value": "93%",
+                "bar_fill": 0.93,
+                "color": "#F59E0B"
+              },
+              {
+                "label": "Weight Balance",
+                "value": "97%",
+                "bar_fill": 0.97,
+                "color": "#10B981"
+              }
+            ],
+            "verdict": "Excellent match. This bundle will blend naturally and move in harmony with your client's hair.",
+            "blending_note": "Client's curl is slightly looser (2B) than bundle (2B-2C). Bundle will appear to match after 2–3 washes as extensions settle into natural pattern.",
+            "shrinkage_advisory": {
+              "bundle_stretched": "18 inches",
+              "predicted_relaxed": "16.5 inches",
+              "client_length": "14 inches",
+              "blending_overlap": "2.5 inches ✓ sufficient"
+            },
+            "actions": [
+              "Order This Bundle →",
+              "View Alternative Matches",
+              "Save to Client Profile"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "flow_d",
+      "name": "FLOW D — BEFORE/AFTER DOCUMENTATION",
+      "label": "The Damage-Proof System",
+      "color": "#F59E0B",
+      "icon": "shield-verified",
+      "position": "bottom",
+      "description": "Timestamped scientific proof that extensions don't damage hair",
+      "steps": [
+        {
+          "id": "d1",
+          "type": "start_node",
+          "label": "BEFORE INSTALLATION",
+          "sublabel": "Baseline Documentation",
+          "icon": "calendar-start",
+          "color": "#F59E0B",
+          "connects_to": "d2"
+        },
+        {
+          "id": "d2",
+          "type": "process_node",
+          "label": "Stylist Runs Client Genome Analysis",
+          "icon": "user-scan",
+          "color": "#F59E0B",
+          "outputs": [
+            "AI records baseline hair health scores:",
+            "Elasticity: 7.5 | Porosity: Medium-High | Cuticle: Good",
+            "Timestamped, stored in client profile",
+            "Digital signature: cannot be altered retroactively"
+          ],
+          "connects_to": "d3"
+        },
+        {
+          "id": "d3",
+          "type": "time_gap_node",
+          "label": "6 Months Later",
+          "sublabel": "Move-Up Appointment",
+          "icon": "clock-forward",
+          "color": "#F59E0B",
+          "visual": "dashed timeline connector",
+          "connects_to": "d4"
+        },
+        {
+          "id": "d4",
+          "type": "process_node",
+          "label": "FOLLOW-UP ANALYSIS",
+          "sublabel": "Stylist Runs Client Genome Again",
+          "icon": "user-scan-repeat",
+          "color": "#F59E0B",
+          "outputs": [
+            "AI records new scores:",
+            "Elasticity: 7.4 | Porosity: Medium-High | Cuticle: Good"
+          ],
+          "connects_to": "d5"
+        },
+        {
+          "id": "d5",
+          "type": "output_card",
+          "label": "HAIR HEALTH COMPARISON",
+          "icon": "compare-chart",
+          "color": "#F59E0B",
+          "border": "amber solid glow",
+          "content": {
+            "period": "6 months",
+            "comparison_table": [
+              {
+                "metric": "Elasticity",
+                "before": "7.5",
+                "after": "7.4",
+                "change": "-0.1",
+                "status": "pass",
+                "icon": "checkmark-green"
+              },
+              {
+                "metric": "Porosity",
+                "before": "Med-High",
+                "after": "Med-High",
+                "change": "Same",
+                "status": "pass",
+                "icon": "checkmark-green"
+              },
+              {
+                "metric": "Cuticle",
+                "before": "Good",
+                "after": "Good",
+                "change": "Same",
+                "status": "pass",
+                "icon": "checkmark-green"
+              }
+            ],
+            "conclusion": "No measurable degradation. Natural hair health maintained throughout extension wear period.",
+            "verified_statement": "\"Extensions do not damage hair when properly installed.\" — Verified by Hair Genome AI Analysis",
+            "actions": [
+              "Generate Client Report PDF",
+              "Share to Portfolio"
+            ],
+            "use_cases": [
+              "Share PDF with clients as proof",
+              "Post on Instagram for credibility",
+              "Use in consultations to overcome objections"
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "from": "flow_a.a7",
+      "to": "flow_c.c1",
+      "label": "Bundle Genome feeds into match",
+      "style": "gold arrow"
+    },
+    {
+      "from": "flow_b.b4",
+      "to": "flow_c.c1",
+      "label": "Client Genome feeds into match",
+      "style": "green arrow"
+    },
+    {
+      "from": "flow_b.b4",
+      "to": "flow_d.d2",
+      "label": "Client profile used for baseline",
+      "style": "green dashed arrow"
+    },
+    {
+      "from": "flow_d.d3",
+      "to": "flow_b.b3",
+      "label": "Re-runs Client Genome analysis",
+      "style": "amber dashed arrow"
+    }
+  ],
+  "footer": {
+    "text": "H&C becomes the GIA of Hair Extensions — The world's first AI-powered hair science diagnostics platform",
+    "style": "gold text on dark background, centered"
+  },
+  "legend": [
+    {
+      "color": "#C9A84C",
+      "label": "Flow A — Bundle Genome (Product)"
+    },
+    {
+      "color": "#10B981",
+      "label": "Flow B — Client Genome (Client)"
+    },
+    {
+      "color": "#3B82F6",
+      "label": "Flow C — Compatibility Match"
+    },
+    {
+      "color": "#F59E0B",
+      "label": "Flow D — Before/After Documentation"
+    }
+  ]
+}

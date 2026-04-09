@@ -1,0 +1,104 @@
+{
+  "title": "Hair Genome — Feature Overview",
+  "subtitle": "What the platform delivers — for stylists, clients, and H&C",
+  "layout": "single slide — left side: 6 compact feature rows stacked vertically with icons, right side: hero mockup image area (40%), slim feasibility bar pinned to bottom",
+  "style": {
+    "theme": "dark premium scientific",
+    "background": "#0A0E1A",
+    "accent_colors": ["#C9A84C", "#FFFFFF", "#3B82F6", "#10B981", "#F59E0B"],
+    "font": "Inter or SF Pro Display",
+    "card_style": "minimal rows — icon + title + one-line description, no heavy borders"
+  },
+  "image_prompt": "Premium dark UI mockup of a hair extension quality certificate displayed on an iPhone 15 Pro, floating at a slight angle. The screen shows a sleek dashboard with a large gold circular score '94/100' at top, four horizontal progress bars (green/gold) for Cuticle, Moisture, Elasticity, Durability metrics, a small QR code icon, and verification checkmarks in green. Below the phone, a faint gold DNA helix glows subtly. Background is deep navy (#0A0E1A) with soft ambient gold light reflections. Style: clean product-shot feel, glass-morphism card on the phone screen, no hands, no text outside the phone. Aspect ratio 9:16 portrait, photorealistic render quality.",
+  "header": {
+    "title": "HAIR GENOME",
+    "title_style": "large, gold gradient text",
+    "tagline": "Every bundle gets a scientific identity. Every client gets a personalized match. Every stylist gets proof.",
+    "tagline_color": "#FFFFFF80"
+  },
+  "features": {
+    "layout": "left 60% — vertical stack, each feature is a single row: colored icon → bold title → short description",
+    "items": [
+      {
+        "number": "01",
+        "name": "Bundle Genome",
+        "icon": "dna-strand",
+        "color": "#C9A84C",
+        "summary": "Our lab tests every bundle across cuticle integrity, moisture, elasticity, and durability. AI converts these into a single Hair Integrity Score (0–100) — a scientific fingerprint for the bundle."
+      },
+      {
+        "number": "02",
+        "name": "Hair Genome Certificate",
+        "icon": "certificate-badge",
+        "color": "#C9A84C",
+        "summary": "Every bundle ships with a QR code. Scan it — instant access to the full digital certificate: scores, origin, texture, color, production date, and verification checks. Think GIA report, but for hair."
+      },
+      {
+        "number": "03",
+        "name": "Client Genome",
+        "icon": "user-scan",
+        "color": "#10B981",
+        "summary": "Stylist uploads 3 photos of client hair. AI reads curl type, porosity, cuticle health, and density — then recommends the best extension method, texture, color, and a personalized care plan."
+      },
+      {
+        "number": "04",
+        "name": "Compatibility Match",
+        "icon": "link-chain",
+        "color": "#3B82F6",
+        "summary": "AI compares Bundle Genome vs. Client Genome across 7 biological factors and outputs a Compatibility Score with a plain-English verdict: will this bundle blend naturally with this client's hair?"
+      },
+      {
+        "number": "05",
+        "name": "Follow-Up Health Comparison",
+        "icon": "compare-chart",
+        "color": "#F59E0B",
+        "summary": "At install, AI records baseline health scores. Months later, it runs the same analysis and compares. Result: timestamped proof that extensions did not damage the client's hair."
+      },
+      {
+        "number": "06",
+        "name": "Stylist Portfolio (B2B)",
+        "icon": "briefcase-professional",
+        "color": "#3B82F6",
+        "summary": "Every install is logged — client profile, bundle used, scores, method, follow-ups. Stylists build a data-backed track record over time. AI predicts reorder windows and sends alerts when clients are due."
+      }
+    ]
+  },
+  "hero_image": {
+    "position": "right 40% of slide, vertically centered",
+    "description": "iPhone mockup showing the Hair Genome Certificate UI — the gold score ring, metric bars, QR badge, and green checkmarks. Floating with subtle gold glow behind it.",
+    "purpose": "Gives the audience an instant visual anchor — they see the product, not just words."
+  },
+  "feasibility_bar": {
+    "label": "CAN WE BUILD THIS?",
+    "label_color": "#FFFFFF",
+    "style": "slim horizontal bar pinned to bottom, 4 compact points side by side, minimal height",
+    "background": "#111827",
+    "border": "subtle top border #C9A84C30",
+    "points": [
+      {
+        "icon": "microscope",
+        "text": "Lab equipment already in-house since 1996 — no new hardware needed",
+        "color": "#10B981"
+      },
+      {
+        "icon": "qr-code",
+        "text": "QR tracking already used in H&C's production planning software",
+        "color": "#10B981"
+      },
+      {
+        "icon": "brain-circuit",
+        "text": "Photo-based AI analysis uses existing vision AI — no custom research required",
+        "color": "#10B981"
+      },
+      {
+        "icon": "rocket",
+        "text": "Phase 1 (Bundle Genome + Client Photos + QR Certificates) can go live in 7-8 weeks with the required resources",
+        "color": "#C9A84C"
+      }
+    ]
+  },
+  "footer": {
+    "text": "H&C becomes the GIA of Hair Extensions — the first brand where every bundle has a scientific identity",
+    "style": "gold text on dark background, centered, subtle"
+  }
+}
